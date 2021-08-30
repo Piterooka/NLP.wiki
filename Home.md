@@ -14,3 +14,7 @@ Additionally, we provide automatic evaluation and release an online leaderboard 
 
 ## https://clarin-pl.eu/index.php/en/home/
 CLARIN-PL to polskie konsorcjum naukowe, część Europejskiej Infrastruktury Badawczej CLARIN (Common Language Resources and Technology Infrastructure). Tworzy je sześć jednostek naukowych, w których powstają elektroniczne zasoby językowe i narzędzia do pracy z dużymi zbiorami tekstów w języku polskim. Infrastruktura ta służy naukowcom (głównie reprezentujących nauki humanistyczne i społeczne) w prowadzeniu badań przy zastosowaniu nowoczesnych rozwiązań cyfrowych. Korzystanie z oprogramowania i aparatury CLARIN jest bezpłatne a utrzymanie polskiego węzła infrastruktury – Centrum Technologii Językowych CLARIN-PL przy Politechnice Wrocławskiej) finansuje Ministerstwo Edukacji i Nauki Rzeczpospolitej Polskiej. Centrum koordynuje rozwój zasobów, narzędzi, zapewnia utrzymanie zaplecza technicznego oraz prowadzi działania na rzecz upowszechniania rozwiązań inżynierii języka w środowisku akademickim poprzez organizację warsztatów, konsultacji oraz redakcję materiałów szkoleniowych.
+
+## http://clip.ipipan.waw.pl/LRT
+Language Tools and Resources for Polish
+This page contains a list of publicly available language tools and resources.
